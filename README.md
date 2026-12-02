@@ -1,6 +1,6 @@
 # Olá! Eu sou Flávio 👋
 
-Sou formado em **Análise e Desenvolvimento de Sistemas**, moro em João Pessoa (PB) e estou em busca de oportunidades como Desenvolvedor de Software Júnior.
+Sou formado em **Análise e Desenvolvimento de Sistemas**, curso **MBA em Inteligência Artificial Aplicada a Negócios** pela FAAP, moro em João Pessoa (PB) e estou em busca de oportunidades como Desenvolvedor de Software Júnior.
 
 Tenho formação acadêmica em desenvolvimento de software, experiência com suporte de TI e estágio acadêmico em desenvolvimento Full Stack. Hoje desenvolvo sistemas para clientes reais: uma plataforma de gestão de flats de temporada e o design system, o site e o sistema de gestão de uma clínica de estética.
 
@@ -106,6 +106,7 @@ Exercícios práticos envolvendo Python, Pandas, Matplotlib, MySQL e Power BI.
 
 ## 🎓 Formação e Experiência
 
+- **MBA em Inteligência Artificial Aplicada a Negócios** — FAAP Online, em andamento (dez/2026 – jun/2027).
 - **Análise e Desenvolvimento de Sistemas** — Conclusão em janeiro de 2026.
 - **Mediação de Tecnologia / Suporte de TI** — Experiência com suporte ao uso de tecnologias em ambiente educacional.
 - **Estágio em Desenvolvimento Full Stack** — Experiência acadêmica com desenvolvimento de software.
@@ -126,3 +127,4 @@ Tenho interesse em engenharia de software, desenvolvimento backend e oportunidad
 
 - Português — Nativo
 - Inglês — Avançado
+- Espanhol — Intermediário
